@@ -11,7 +11,7 @@ const ProfileCard = ({ name, title, imageUrl }) => {
         width: "220px",
         textAlign: "center",
         boxShadow: "0 4px 8px rgba(0,0,0,0.08)",
-        background: "#fff"
+        background: "#fff",
       }}
     >
       <img
@@ -22,7 +22,7 @@ const ProfileCard = ({ name, title, imageUrl }) => {
           height: "100px",
           borderRadius: "50%",
           objectFit: "cover",
-          marginBottom: "12px"
+          marginBottom: "12px",
         }}
       />
       <h2 style={{ margin: "0 0 6px", fontSize: "18px" }}>{name}</h2>

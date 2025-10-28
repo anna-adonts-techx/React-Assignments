@@ -12,7 +12,7 @@ function App() {
         alignItems: "center",
         minHeight: "100vh",
         padding: "24px",
-        flexWrap: "wrap"
+        flexWrap: "wrap",
       }}
     >
       <ProfileCard
